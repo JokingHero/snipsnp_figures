@@ -1,0 +1,9 @@
+has_snps,HDR
+PAM site only,"19,84"
+PAM site only,"14,52"
+PAM site only,"18,22"
+PAM site + seed,"21,27"
+PAM site + seed,"23,55"
+PAM site + seed,"24,42"
+PAM site + seed + end,"25,27"
+PAM site + seed + end,"30,8"
